@@ -1,0 +1,60 @@
+//////////////////////////////////////////////
+##1
+class hesapmakinesi:
+    def __init__(self,say1,say2):#parametre almazsa boş bırak self consacter metoduna ulaşmak için kullanılır
+        self.say1=say1
+        self.say2=say2
+        self.hafiza=[]#her olan işlemi kaydet
+
+    def topla(self):
+        sonuc=self.say1+self.say2
+        self.hafiza.append(sonuc)
+        print(sonuc)
+
+    def carp(self):
+        sonuc=self.say1*self.say2
+        self.hafiza.append(sonuc)
+        print(sonuc)
+çıktılar:
+B=hesapmakinesi(6,4)
+B.say1
+6
+B.carp()
+24
+B.topla()
+10
+B.topla()
+10
+B.hafiza
+[24, 10, 10]
+B.hafiza.pop()
+10
+B.hafiza.pop()
+10
+B.hafiza.pop()
+24
+//////////////////////////////////////////////
+##2
+class carpimtablosu:
+    def __init__(self,say1):
+        self.say1=say1
+
+    def yazdir(self):
+        a=10
+        for i in range(self.say1):
+            print(f'{self.say1}x {a}={self.say1*a}')
+            a=a-1
+c=carpimtablosu(9)
+c.yazdir()
+çıktılar
+9x 10=90
+9x 9=81
+9x 8=72
+9x 7=63
+9x 6=54
+9x 5=45
+9x 4=36
+9x 3=27
+9x 2=18
+
+
